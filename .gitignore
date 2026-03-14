@@ -1,0 +1,12 @@
+# Common ignored files
+node_modules/
+backend/venv/
+backend/__pycache__/
+backend/.git/
+frontend/node_modules/
+frontend/build/
+frontend/.git/
+.env
+.DS_Store
+*.pyc
+*.log
